@@ -1,0 +1,33 @@
+.navbar {
+  background-color: #1e1d1d;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navLinks {
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navLink {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.navLink:hover {
+  color: #646cff;
+}
+
+.active {
+  color: #646cff;
+  border-bottom: 2px solid #646cff;
+}
